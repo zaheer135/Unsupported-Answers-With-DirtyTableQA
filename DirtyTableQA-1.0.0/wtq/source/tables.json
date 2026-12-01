@@ -1,0 +1,3763 @@
+[
+  {
+    "source_table": "csv/204-csv/572.tsv",
+    "source_title": "Montana locations by per capita income",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=587194732",
+    "page_id": 1828044,
+    "split": "dev",
+    "group": "population",
+    "entity_column": "County",
+    "value_column": "Population",
+    "records": [
+      [
+        1,
+        "McCone",
+        1734
+      ],
+      [
+        10,
+        "Lewis and Clark",
+        63395
+      ],
+      [
+        14,
+        "Park",
+        15636
+      ],
+      [
+        16,
+        "Missoula",
+        109299
+      ],
+      [
+        18,
+        "Phillips",
+        4253
+      ],
+      [
+        19,
+        "Judith Basin",
+        2072
+      ],
+      [
+        20,
+        "Ravalli",
+        40212
+      ],
+      [
+        22,
+        "Madison",
+        7691
+      ],
+      [
+        24,
+        "Cascade",
+        81327
+      ],
+      [
+        28,
+        "Fergus",
+        11586
+      ],
+      [
+        31,
+        "Powder River",
+        1743
+      ],
+      [
+        32,
+        "Hill",
+        16096
+      ],
+      [
+        37,
+        "Treasure",
+        718
+      ],
+      [
+        38,
+        "Musselshell",
+        4538
+      ],
+      [
+        45,
+        "Lincoln",
+        19687
+      ],
+      [
+        49,
+        "Liberty",
+        2339
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/606.tsv",
+    "source_title": "United States presidential election in New York, 2004",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=583815170",
+    "page_id": 1756364,
+    "split": "dev",
+    "group": "votes",
+    "entity_column": "County",
+    "value_column": "Votes",
+    "records": [
+      [
+        3,
+        "Brooklyn",
+        514973
+      ],
+      [
+        6,
+        "Albany",
+        89323
+      ],
+      [
+        16,
+        "Columbia",
+        15929
+      ],
+      [
+        20,
+        "Suffolk",
+        315909
+      ],
+      [
+        25,
+        "Otsego",
+        12723
+      ],
+      [
+        30,
+        "Saratoga",
+        48730
+      ],
+      [
+        31,
+        "Seneca",
+        6979
+      ],
+      [
+        34,
+        "Orange",
+        63394
+      ],
+      [
+        35,
+        "Chemung",
+        17080
+      ],
+      [
+        37,
+        "Jefferson",
+        16860
+      ],
+      [
+        40,
+        "Oneida",
+        40792
+      ],
+      [
+        46,
+        "Delaware",
+        8724
+      ],
+      [
+        56,
+        "Wayne",
+        15709
+      ],
+      [
+        57,
+        "Genesee",
+        10331
+      ],
+      [
+        58,
+        "Orleans",
+        5959
+      ],
+      [
+        62,
+        "Hamilton",
+        1145
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/33.tsv",
+    "source_title": "Wikimania",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=602200605",
+    "page_id": 19660380,
+    "split": "dev",
+    "group": "attendance",
+    "entity_column": "Date",
+    "value_column": "attendance",
+    "records": [
+      [
+        1,
+        "August 5–7",
+        380
+      ],
+      [
+        2,
+        "August 4–6",
+        400
+      ],
+      [
+        3,
+        "August 3–5",
+        440
+      ],
+      [
+        4,
+        "July 17–19",
+        650
+      ],
+      [
+        5,
+        "August 26–28",
+        559
+      ],
+      [
+        7,
+        "August 4–7",
+        720
+      ],
+      [
+        8,
+        "July 12–15",
+        1400
+      ],
+      [
+        9,
+        "August 7–11",
+        700
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/954.tsv",
+    "source_title": "Curling at the 2011 Winter Universiade",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=592516075",
+    "page_id": 29795999,
+    "split": "dev",
+    "group": "points",
+    "entity_column": "Country",
+    "value_column": "Points",
+    "records": [
+      [
+        1,
+        "Canada",
+        67
+      ],
+      [
+        2,
+        "China",
+        52
+      ],
+      [
+        3,
+        "Sweden",
+        50
+      ],
+      [
+        4,
+        "Great Britain",
+        48
+      ],
+      [
+        5,
+        "Russia",
+        45
+      ],
+      [
+        6,
+        "United States",
+        32
+      ],
+      [
+        7,
+        "Switzerland",
+        29
+      ],
+      [
+        8,
+        "Germany",
+        23
+      ],
+      [
+        9,
+        "Denmark",
+        20
+      ],
+      [
+        10,
+        "Czech Republic",
+        19
+      ],
+      [
+        11,
+        "South Korea",
+        11
+      ],
+      [
+        12,
+        "Japan",
+        9
+      ],
+      [
+        13,
+        "France",
+        7
+      ],
+      [
+        14,
+        "Norway",
+        6
+      ],
+      [
+        15,
+        "Poland",
+        2
+      ],
+      [
+        16,
+        "Italy",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/835.tsv",
+    "source_title": "Gunter Thiebaut",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=559851609",
+    "page_id": 18314300,
+    "split": "dev",
+    "group": "goals",
+    "entity_column": "Season",
+    "value_column": "Goals",
+    "records": [
+      [
+        2,
+        "1998/99",
+        7
+      ],
+      [
+        3,
+        "1999/00",
+        7
+      ],
+      [
+        4,
+        "2000/01",
+        6
+      ],
+      [
+        5,
+        "2001/02",
+        8
+      ],
+      [
+        6,
+        "2002/03",
+        23
+      ],
+      [
+        7,
+        "2003/04",
+        16
+      ],
+      [
+        8,
+        "2004/05",
+        7
+      ],
+      [
+        11,
+        "2006/07",
+        21
+      ],
+      [
+        12,
+        "2007/08",
+        22
+      ],
+      [
+        13,
+        "2008/09",
+        20
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/473.tsv",
+    "source_title": "1959 Dutch Grand Prix",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=573883709",
+    "page_id": 1122188,
+    "split": "dev",
+    "group": "racing",
+    "entity_column": "Driver",
+    "value_column": "Laps",
+    "records": [
+      [
+        1,
+        "Jo Bonnier",
+        75
+      ],
+      [
+        2,
+        "Jack Brabham",
+        75
+      ],
+      [
+        3,
+        "Masten Gregory",
+        75
+      ],
+      [
+        4,
+        "Innes Ireland",
+        74
+      ],
+      [
+        5,
+        "Jean Behra",
+        74
+      ],
+      [
+        6,
+        "Phil Hill",
+        73
+      ],
+      [
+        7,
+        "Graham Hill",
+        73
+      ],
+      [
+        8,
+        "Maurice Trintignant",
+        73
+      ],
+      [
+        9,
+        "Cliff Allison",
+        71
+      ],
+      [
+        10,
+        "Carel Godin de Beaufort",
+        68
+      ],
+      [
+        11,
+        "Stirling Moss",
+        62
+      ],
+      [
+        12,
+        "Harry Schell",
+        46
+      ],
+      [
+        13,
+        "Tony Brooks",
+        42
+      ],
+      [
+        14,
+        "Carroll Shelby",
+        25
+      ],
+      [
+        15,
+        "Roy Salvadori",
+        3
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/183.tsv",
+    "source_title": "1973 Asian Athletics Championships",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=597733398",
+    "page_id": 9971939,
+    "split": "dev",
+    "group": "medals",
+    "entity_column": "Nation",
+    "value_column": "Gold",
+    "records": [
+      [
+        1,
+        "Japan",
+        18
+      ],
+      [
+        2,
+        "India",
+        4
+      ],
+      [
+        3,
+        "Philippines",
+        4
+      ],
+      [
+        4,
+        "Taiwan",
+        2
+      ],
+      [
+        5,
+        "South Korea",
+        2
+      ],
+      [
+        6,
+        "Thailand",
+        2
+      ],
+      [
+        7,
+        "Pakistan",
+        2
+      ],
+      [
+        8,
+        "Iran",
+        2
+      ],
+      [
+        9,
+        "Israel",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/202-csv/262.tsv",
+    "source_title": "List of correctional facilities in New Zealand",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=597712104",
+    "page_id": 2251789,
+    "split": "dev",
+    "group": "capacity",
+    "entity_column": "Name",
+    "value_column": "Capacity",
+    "records": [
+      [
+        1,
+        "Northland Region Corrections Facility",
+        548
+      ],
+      [
+        2,
+        "Auckland Prison",
+        681
+      ],
+      [
+        3,
+        "Mount Eden Corrections Facility",
+        966
+      ],
+      [
+        5,
+        "Spring Hill Corrections Facility",
+        1050
+      ],
+      [
+        6,
+        "Waikeria Prison",
+        750
+      ],
+      [
+        7,
+        "Tongariro/Rangipo Prison",
+        540
+      ],
+      [
+        8,
+        "Whanganui Prison",
+        538
+      ],
+      [
+        9,
+        "Hawke's Bay Regional Prison",
+        666
+      ],
+      [
+        10,
+        "Manawatu Prison",
+        290
+      ],
+      [
+        11,
+        "Rimutaka Prison",
+        942
+      ],
+      [
+        12,
+        "Arohata Prison",
+        88
+      ],
+      [
+        13,
+        "Christchurch Men's Prison",
+        926
+      ],
+      [
+        14,
+        "Christchurch Women's Prison",
+        138
+      ],
+      [
+        15,
+        "Rolleston Prison",
+        260
+      ],
+      [
+        16,
+        "Otago Corrections Facility",
+        485
+      ],
+      [
+        17,
+        "Invercargill Prison",
+        180
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/154.tsv",
+    "source_title": "Somerset County Cricket Club in 1890",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=580024161",
+    "page_id": 25595808,
+    "split": "dev",
+    "group": "games",
+    "entity_column": "Player",
+    "value_column": "Matches",
+    "records": [
+      [
+        1,
+        "Herbie Hewett",
+        10
+      ],
+      [
+        2,
+        "Lionel Palairet",
+        10
+      ],
+      [
+        3,
+        "Bill Roe",
+        8
+      ],
+      [
+        4,
+        "George Nichols",
+        13
+      ],
+      [
+        5,
+        "John Challen",
+        9
+      ],
+      [
+        6,
+        "Ted Tyler",
+        13
+      ],
+      [
+        7,
+        "Crescens Robinson",
+        9
+      ],
+      [
+        8,
+        "Albert Clapp",
+        11
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/732.tsv",
+    "source_title": "Christian Social People's Party",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=598103557",
+    "page_id": 424654,
+    "split": "dev",
+    "group": "other",
+    "entity_column": "Year",
+    "value_column": "Seats",
+    "records": [
+      [
+        1,
+        "1945",
+        25
+      ],
+      [
+        2,
+        "1948",
+        22
+      ],
+      [
+        3,
+        "1951",
+        21
+      ],
+      [
+        4,
+        "1954",
+        26
+      ],
+      [
+        5,
+        "1959",
+        21
+      ],
+      [
+        6,
+        "1964",
+        22
+      ],
+      [
+        7,
+        "1968",
+        21
+      ],
+      [
+        8,
+        "1974",
+        18
+      ],
+      [
+        9,
+        "1979",
+        24
+      ],
+      [
+        10,
+        "1984",
+        25
+      ],
+      [
+        11,
+        "1989",
+        22
+      ],
+      [
+        12,
+        "1994",
+        21
+      ],
+      [
+        13,
+        "1999",
+        19
+      ],
+      [
+        14,
+        "2004",
+        24
+      ],
+      [
+        15,
+        "2009",
+        26
+      ],
+      [
+        16,
+        "2013",
+        23
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/413.tsv",
+    "source_title": "Province of Alessandria",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=588549993",
+    "page_id": 1448810,
+    "split": "dev",
+    "group": "population",
+    "entity_column": "City",
+    "value_column": "Population",
+    "records": [
+      [
+        1,
+        "Alessandria",
+        94191
+      ],
+      [
+        2,
+        "Casale Monferrato",
+        36039
+      ],
+      [
+        3,
+        "Novi Ligure",
+        28581
+      ],
+      [
+        4,
+        "Tortona",
+        27476
+      ],
+      [
+        5,
+        "Acqui Terme",
+        20426
+      ],
+      [
+        6,
+        "Valenza",
+        20282
+      ],
+      [
+        7,
+        "Ovada",
+        11912
+      ],
+      [
+        8,
+        "Serravalle Scrivia",
+        6445
+      ],
+      [
+        9,
+        "Arquata Scrivia",
+        6260
+      ],
+      [
+        10,
+        "Castelnuovo Scrivia",
+        5473
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/786.tsv",
+    "source_title": "New Democratic Party candidates, 2008 Canadian federal election",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=583500645",
+    "page_id": 10953705,
+    "split": "dev",
+    "group": "votes",
+    "entity_column": "Candidate",
+    "value_column": "Votes",
+    "records": [
+      [
+        1,
+        "Mark MacNeill",
+        7660
+      ],
+      [
+        2,
+        "Mary Louise Lorefice",
+        7659
+      ],
+      [
+        3,
+        "Karen Olsson",
+        4874
+      ],
+      [
+        4,
+        "Brad Pye",
+        12793
+      ],
+      [
+        5,
+        "Megan Leslie",
+        19252
+      ],
+      [
+        6,
+        "Tamara Lorincz",
+        12201
+      ],
+      [
+        7,
+        "Carol E. Harris",
+        8291
+      ],
+      [
+        8,
+        "Peter Stoffer",
+        24279
+      ],
+      [
+        9,
+        "Gordon S. Earle",
+        13456
+      ],
+      [
+        10,
+        "Wayne McKay",
+        8559
+      ],
+      [
+        11,
+        "George Barron",
+        7097
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/947.tsv",
+    "source_title": "1974 Kansas City Chiefs season",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=584050536",
+    "page_id": 12536281,
+    "split": "dev",
+    "group": "attendance",
+    "entity_column": "Date",
+    "value_column": "Attendance",
+    "records": [
+      [
+        1,
+        "September 15, 1974",
+        74854
+      ],
+      [
+        2,
+        "September 22, 1974",
+        48108
+      ],
+      [
+        3,
+        "September 29, 1974",
+        28538
+      ],
+      [
+        4,
+        "October 6, 1974",
+        67298
+      ],
+      [
+        5,
+        "October 13, 1974",
+        65517
+      ],
+      [
+        6,
+        "October 20, 1974",
+        67779
+      ],
+      [
+        7,
+        "October 27, 1974",
+        34371
+      ],
+      [
+        8,
+        "November 3, 1974",
+        61437
+      ],
+      [
+        9,
+        "November 10, 1974",
+        48551
+      ],
+      [
+        10,
+        "November 18, 1974",
+        50236
+      ],
+      [
+        11,
+        "November 24, 1974",
+        49777
+      ],
+      [
+        12,
+        "December 1, 1974",
+        41863
+      ],
+      [
+        13,
+        "December 8, 1974",
+        60577
+      ],
+      [
+        14,
+        "December 14, 1974",
+        35480
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/743.tsv",
+    "source_title": "2009 Chinese Grand Prix",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=589575162",
+    "page_id": 21958115,
+    "split": "dev",
+    "group": "points",
+    "entity_column": "Driver",
+    "value_column": "Points",
+    "records": [
+      [
+        1,
+        "Sebastian Vettel",
+        10
+      ],
+      [
+        2,
+        "Mark Webber",
+        8
+      ],
+      [
+        3,
+        "Jenson Button",
+        6
+      ],
+      [
+        4,
+        "Rubens Barrichello",
+        5
+      ],
+      [
+        5,
+        "Heikki Kovalainen",
+        4
+      ],
+      [
+        6,
+        "Lewis Hamilton",
+        3
+      ],
+      [
+        7,
+        "Timo Glock",
+        2
+      ],
+      [
+        8,
+        "Sébastien Buemi",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/176.tsv",
+    "source_title": "List of Brazilian footballers",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=592680040",
+    "page_id": 5999181,
+    "split": "dev",
+    "group": "goals",
+    "entity_column": "Name",
+    "value_column": "Goals",
+    "records": [
+      [
+        5,
+        "Zé Roberto",
+        6
+      ],
+      [
+        12,
+        "Lucio",
+        5
+      ],
+      [
+        18,
+        "Luisão",
+        1
+      ],
+      [
+        21,
+        "Kaká",
+        29
+      ],
+      [
+        24,
+        "Diego",
+        4
+      ],
+      [
+        26,
+        "Gilberto",
+        1
+      ],
+      [
+        29,
+        "Nilmar",
+        9
+      ],
+      [
+        40,
+        "Elano",
+        9
+      ],
+      [
+        43,
+        "Grafite",
+        1
+      ],
+      [
+        44,
+        "Daniel Carvalho",
+        1
+      ],
+      [
+        47,
+        "Daniel Alves",
+        5
+      ],
+      [
+        50,
+        "Josué",
+        1
+      ],
+      [
+        61,
+        "Alexandre Pato",
+        9
+      ],
+      [
+        93,
+        "Jádson",
+        1
+      ],
+      [
+        97,
+        "Jonas",
+        2
+      ],
+      [
+        107,
+        "Paulinho",
+        5
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/205.tsv",
+    "source_title": "1970 Targa Florio",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=595359109",
+    "page_id": 36740106,
+    "split": "dev",
+    "group": "racing",
+    "entity_column": "Team",
+    "value_column": "Laps",
+    "records": [
+      [
+        1,
+        "Silvestre Semilia",
+        6
+      ],
+      [
+        2,
+        "Luigi Rinaldi",
+        6
+      ],
+      [
+        6,
+        "V10 Kleber",
+        5
+      ],
+      [
+        12,
+        "Salvatore Gagliano",
+        3
+      ],
+      [
+        13,
+        "Gianluigi Verna",
+        3
+      ],
+      [
+        16,
+        "Abarth-Osella",
+        2
+      ],
+      [
+        17,
+        "Scuderia Brescia Corse",
+        2
+      ],
+      [
+        18,
+        "\"Gero\"",
+        2
+      ],
+      [
+        20,
+        "Giampaolo Baruffi",
+        1
+      ],
+      [
+        21,
+        "Giovanni Rizzo",
+        1
+      ],
+      [
+        22,
+        "Aldo Bersano",
+        1
+      ],
+      [
+        23,
+        "Jolly Club",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/739.tsv",
+    "source_title": "2003 Summer Universiade",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=599588119",
+    "page_id": 4225766,
+    "split": "dev",
+    "group": "medals",
+    "entity_column": "Nation",
+    "value_column": "Gold",
+    "records": [
+      [
+        1,
+        "China",
+        41
+      ],
+      [
+        2,
+        "Russia",
+        26
+      ],
+      [
+        3,
+        "South Korea",
+        26
+      ],
+      [
+        4,
+        "Ukraine",
+        23
+      ],
+      [
+        5,
+        "Japan",
+        13
+      ],
+      [
+        7,
+        "Great Britain",
+        8
+      ],
+      [
+        8,
+        "United States",
+        5
+      ],
+      [
+        9,
+        "North Korea",
+        3
+      ],
+      [
+        10,
+        "Poland",
+        3
+      ],
+      [
+        13,
+        "Germany",
+        3
+      ],
+      [
+        17,
+        "Italy",
+        2
+      ],
+      [
+        18,
+        "Kazakhstan",
+        2
+      ],
+      [
+        19,
+        "South Africa",
+        2
+      ],
+      [
+        20,
+        "Uzbekistan",
+        2
+      ],
+      [
+        24,
+        "Netherlands",
+        1
+      ],
+      [
+        28,
+        "Moldova",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/581.tsv",
+    "source_title": "2010 Chinese Super League",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=578175447",
+    "page_id": 19414382,
+    "split": "dev",
+    "group": "capacity",
+    "entity_column": "City",
+    "value_column": "Capacity",
+    "records": [
+      [
+        1,
+        "Beijing",
+        62000
+      ],
+      [
+        2,
+        "Changchun",
+        25000
+      ],
+      [
+        3,
+        "Changsha",
+        55000
+      ],
+      [
+        4,
+        "Chongqing",
+        58680
+      ],
+      [
+        5,
+        "Dalian",
+        30775
+      ],
+      [
+        6,
+        "Hangzhou",
+        51139
+      ],
+      [
+        7,
+        "Zhengzhou",
+        29000
+      ],
+      [
+        8,
+        "Nanjing",
+        61443
+      ],
+      [
+        9,
+        "Shenyang",
+        24000
+      ],
+      [
+        10,
+        "Nanchang",
+        20000
+      ],
+      [
+        11,
+        "Qingdao",
+        20525
+      ],
+      [
+        12,
+        "Xi'an",
+        47565
+      ],
+      [
+        13,
+        "Jinan",
+        43700
+      ],
+      [
+        14,
+        "Shanghai",
+        33060
+      ],
+      [
+        15,
+        "Shenzhen",
+        32500
+      ],
+      [
+        16,
+        "Tianjin",
+        36390
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/145.tsv",
+    "source_title": "1992–93 Segunda División",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=551305841",
+    "page_id": 12097215,
+    "split": "dev",
+    "group": "games",
+    "entity_column": "Club",
+    "value_column": "Wins",
+    "records": [
+      [
+        2,
+        "Real Valladolid",
+        20
+      ],
+      [
+        3,
+        "Racing de Santander",
+        23
+      ],
+      [
+        4,
+        "RCD Mallorca",
+        21
+      ],
+      [
+        5,
+        "Real Betis",
+        16
+      ],
+      [
+        6,
+        "Real Madrid B",
+        15
+      ],
+      [
+        7,
+        "Atlético Marbella",
+        17
+      ],
+      [
+        8,
+        "Barcelona B",
+        15
+      ],
+      [
+        9,
+        "CP Mérida",
+        13
+      ],
+      [
+        10,
+        "CD Castellón",
+        13
+      ],
+      [
+        11,
+        "CD Badajoz",
+        14
+      ],
+      [
+        14,
+        "Palamós CF",
+        12
+      ],
+      [
+        16,
+        "SD Eibar",
+        10
+      ],
+      [
+        17,
+        "UE Figueres",
+        11
+      ],
+      [
+        18,
+        "CD Lugo",
+        7
+      ],
+      [
+        19,
+        "Sestao",
+        7
+      ],
+      [
+        20,
+        "CE Sabadell FC 1",
+        8
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/600.tsv",
+    "source_title": "Civil parishes in Merseyside",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=582755413",
+    "page_id": 1469686,
+    "split": "dev",
+    "group": "population",
+    "entity_column": "Name",
+    "value_column": "Population",
+    "records": [
+      [
+        8,
+        "Whiston",
+        13629
+      ],
+      [
+        9,
+        "Liverpool",
+        439473
+      ],
+      [
+        12,
+        "Crosby",
+        45872
+      ],
+      [
+        14,
+        "Hightown",
+        2247
+      ],
+      [
+        15,
+        "Ince Blundell",
+        518
+      ],
+      [
+        19,
+        "Maghull",
+        22225
+      ],
+      [
+        20,
+        "Melling",
+        2810
+      ],
+      [
+        25,
+        "Bold",
+        2283
+      ],
+      [
+        27,
+        "Haydock",
+        15684
+      ],
+      [
+        28,
+        "Newton le Willows",
+        21418
+      ],
+      [
+        29,
+        "Rainford",
+        8344
+      ],
+      [
+        30,
+        "Rainhill",
+        11913
+      ],
+      [
+        32,
+        "St Helens",
+        91414
+      ],
+      [
+        33,
+        "Windle",
+        2542
+      ],
+      [
+        34,
+        "Bebington",
+        58226
+      ],
+      [
+        38,
+        "Wallasey",
+        84348
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/616.tsv",
+    "source_title": "United States Senate special election in California, 1992",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=410069279",
+    "page_id": 18656607,
+    "split": "dev",
+    "group": "votes",
+    "entity_column": "County",
+    "value_column": "Votes",
+    "records": [
+      [
+        6,
+        "Contra Costa",
+        229988
+      ],
+      [
+        13,
+        "Monterey",
+        66417
+      ],
+      [
+        21,
+        "Stanislaus",
+        62110
+      ],
+      [
+        22,
+        "Santa Barbara",
+        77900
+      ],
+      [
+        23,
+        "San Joaquin",
+        76607
+      ],
+      [
+        26,
+        "Alpine",
+        287
+      ],
+      [
+        33,
+        "Placer",
+        40511
+      ],
+      [
+        38,
+        "Mono",
+        1931
+      ],
+      [
+        39,
+        "Fresno",
+        94988
+      ],
+      [
+        42,
+        "Siskiyou",
+        8963
+      ],
+      [
+        45,
+        "Yuba",
+        6890
+      ],
+      [
+        49,
+        "Madera",
+        11682
+      ],
+      [
+        50,
+        "Tehama",
+        8253
+      ],
+      [
+        51,
+        "Shasta",
+        25111
+      ],
+      [
+        52,
+        "Colusa",
+        2083
+      ],
+      [
+        53,
+        "Inyo",
+        3067
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/280.tsv",
+    "source_title": "1996 Indianapolis Colts season",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=585799273",
+    "page_id": 14883111,
+    "split": "dev",
+    "group": "attendance",
+    "entity_column": "Date",
+    "value_column": "Attendance",
+    "records": [
+      [
+        1,
+        "September 1, 1996",
+        48133
+      ],
+      [
+        2,
+        "September 8, 1996",
+        63534
+      ],
+      [
+        3,
+        "September 15, 1996",
+        63021
+      ],
+      [
+        4,
+        "September 23, 1996",
+        60891
+      ],
+      [
+        6,
+        "October 6, 1996",
+        79401
+      ],
+      [
+        7,
+        "October 13, 1996",
+        56978
+      ],
+      [
+        8,
+        "October 20, 1996",
+        58725
+      ],
+      [
+        9,
+        "October 27, 1996",
+        54254
+      ],
+      [
+        10,
+        "November 3, 1996",
+        58484
+      ],
+      [
+        11,
+        "November 10, 1996",
+        66623
+      ],
+      [
+        12,
+        "November 17, 1996",
+        48322
+      ],
+      [
+        13,
+        "November 24, 1996",
+        58226
+      ],
+      [
+        14,
+        "December 1, 1996",
+        53804
+      ],
+      [
+        15,
+        "December 5, 1996",
+        52689
+      ],
+      [
+        16,
+        "December 15, 1996",
+        71136
+      ],
+      [
+        17,
+        "December 22, 1996",
+        49389
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/621.tsv",
+    "source_title": "2000–01 New York Knicks season",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=586133457",
+    "page_id": 17309791,
+    "split": "dev",
+    "group": "points",
+    "entity_column": "Player",
+    "value_column": "Points",
+    "records": [
+      [
+        1,
+        "Allan Houston",
+        1459
+      ],
+      [
+        2,
+        "Latrell Sprewell",
+        1364
+      ],
+      [
+        3,
+        "Glen Rice",
+        899
+      ],
+      [
+        4,
+        "Marcus Camby",
+        759
+      ],
+      [
+        5,
+        "Kurt Thomas",
+        800
+      ],
+      [
+        6,
+        "Larry Johnson",
+        645
+      ],
+      [
+        7,
+        "Charlie Ward",
+        433
+      ],
+      [
+        8,
+        "Othella Harrington",
+        185
+      ],
+      [
+        9,
+        "Mark Jackson",
+        170
+      ],
+      [
+        10,
+        "Chris Childs",
+        245
+      ],
+      [
+        11,
+        "Erick Strickland",
+        120
+      ],
+      [
+        12,
+        "Lavor Postell",
+        59
+      ],
+      [
+        13,
+        "Felton Spencer",
+        39
+      ],
+      [
+        14,
+        "Luc Longley",
+        49
+      ],
+      [
+        15,
+        "Rick Brunson",
+        20
+      ],
+      [
+        16,
+        "Travis Knight",
+        29
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/692.tsv",
+    "source_title": "1945–46 in Swedish football",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=584805617",
+    "page_id": 10126993,
+    "split": "dev",
+    "group": "goals",
+    "entity_column": "name",
+    "value_column": "goals",
+    "records": [
+      [
+        4,
+        "Henry \"Garvis\" Carlsson",
+        4
+      ],
+      [
+        7,
+        "Karl-Erik Grahn",
+        1
+      ],
+      [
+        8,
+        "Gunnar \"Il Professore\" Gren",
+        9
+      ],
+      [
+        9,
+        "Erik \"Mulle\" Holmqvist",
+        1
+      ],
+      [
+        16,
+        "Stellan Nilsson",
+        1
+      ],
+      [
+        18,
+        "Gunnar Nordahl",
+        6
+      ],
+      [
+        20,
+        "Arne Nyberg",
+        4
+      ],
+      [
+        21,
+        "Stig Nyström",
+        1
+      ],
+      [
+        22,
+        "Vincent Persson",
+        1
+      ],
+      [
+        27,
+        "Börje Tapper",
+        5
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/454.tsv",
+    "source_title": "List of cities and towns in Romania",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=600377181",
+    "page_id": 214467,
+    "split": "test",
+    "group": "population",
+    "entity_column": "City",
+    "value_column": "Population (2011)",
+    "records": [
+      [
+        9,
+        "Ploiești",
+        209945
+      ],
+      [
+        11,
+        "Brăila",
+        180302
+      ],
+      [
+        29,
+        "Tulcea",
+        73707
+      ],
+      [
+        57,
+        "Pașcani",
+        33745
+      ],
+      [
+        69,
+        "Borșa",
+        27611
+      ],
+      [
+        108,
+        "Calafat",
+        17336
+      ],
+      [
+        113,
+        "Adjud",
+        16045
+      ],
+      [
+        157,
+        "Sântana",
+        11428
+      ],
+      [
+        195,
+        "Năsăud",
+        9587
+      ],
+      [
+        201,
+        "Salcea",
+        9015
+      ],
+      [
+        203,
+        "Uricani",
+        8972
+      ],
+      [
+        221,
+        "Plopeni",
+        7718
+      ],
+      [
+        231,
+        "Dumbrăveni",
+        7388
+      ],
+      [
+        233,
+        "Amara",
+        7345
+      ],
+      [
+        248,
+        "Sărmașu",
+        6942
+      ],
+      [
+        251,
+        "Cajvana",
+        6901
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/202-csv/91.tsv",
+    "source_title": "West Derbyshire (UK Parliament constituency)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=588532581",
+    "page_id": 1814917,
+    "split": "test",
+    "group": "votes",
+    "entity_column": "Party",
+    "value_column": "Votes",
+    "records": [
+      [
+        1,
+        "Conservative",
+        24280
+      ],
+      [
+        2,
+        "Labour",
+        16910
+      ],
+      [
+        3,
+        "Liberal Democrat",
+        7922
+      ],
+      [
+        4,
+        "UKIP",
+        672
+      ],
+      [
+        5,
+        "Monster Raving Loony",
+        472
+      ],
+      [
+        6,
+        "Independent",
+        333
+      ],
+      [
+        7,
+        "Majority",
+        7370
+      ],
+      [
+        8,
+        "Turnout",
+        50589
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/657.tsv",
+    "source_title": "2012 Wisconsin Badgers football team",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=592079225",
+    "page_id": 35291387,
+    "split": "test",
+    "group": "attendance",
+    "entity_column": "Date",
+    "value_column": "Attendance",
+    "records": [
+      [
+        1,
+        "September 1",
+        79568
+      ],
+      [
+        2,
+        "September 8",
+        42189
+      ],
+      [
+        3,
+        "September 15",
+        79332
+      ],
+      [
+        4,
+        "September 22",
+        79806
+      ],
+      [
+        5,
+        "September 29",
+        85962
+      ],
+      [
+        6,
+        "October 6",
+        80096
+      ],
+      [
+        7,
+        "October 13",
+        46007
+      ],
+      [
+        8,
+        "October 20",
+        80587
+      ],
+      [
+        9,
+        "October 27",
+        80538
+      ],
+      [
+        10,
+        "November 10",
+        43240
+      ],
+      [
+        11,
+        "November 17",
+        80112
+      ],
+      [
+        12,
+        "November 24",
+        93505
+      ],
+      [
+        13,
+        "December 1",
+        41260
+      ],
+      [
+        14,
+        "January 1, 2013",
+        93259
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/659.tsv",
+    "source_title": "2003 Grand Prix of Monterey",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=589352391",
+    "page_id": 18805166,
+    "split": "test",
+    "group": "points",
+    "entity_column": "Driver",
+    "value_column": "Points",
+    "records": [
+      [
+        1,
+        "Patrick Carpentier",
+        22
+      ],
+      [
+        2,
+        "Bruno Junqueira",
+        17
+      ],
+      [
+        3,
+        "Paul Tracy",
+        14
+      ],
+      [
+        4,
+        "Michel Jourdain, Jr.",
+        12
+      ],
+      [
+        5,
+        "Mario Haberfeld",
+        10
+      ],
+      [
+        6,
+        "Oriol Servià",
+        8
+      ],
+      [
+        7,
+        "Adrian Fernández",
+        6
+      ],
+      [
+        8,
+        "Jimmy Vasser",
+        5
+      ],
+      [
+        9,
+        "Tiago Monteiro",
+        4
+      ],
+      [
+        10,
+        "Mario Domínguez",
+        3
+      ],
+      [
+        11,
+        "Bryan Herta",
+        2
+      ],
+      [
+        12,
+        "Ryan Hunter-Reay",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/410.tsv",
+    "source_title": "United States men's national soccer team",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=602520024",
+    "page_id": 582488,
+    "split": "test",
+    "group": "goals",
+    "entity_column": "Player",
+    "value_column": "Goals",
+    "records": [
+      [
+        1,
+        "Landon Donovan",
+        57
+      ],
+      [
+        2,
+        "Clint Dempsey",
+        36
+      ],
+      [
+        3,
+        "Eric Wynalda",
+        34
+      ],
+      [
+        4,
+        "Brian McBride",
+        30
+      ],
+      [
+        5,
+        "Joe-Max Moore",
+        24
+      ],
+      [
+        6,
+        "Jozy Altidore",
+        21
+      ],
+      [
+        7,
+        "Bruce Murray",
+        21
+      ],
+      [
+        8,
+        "Eddie Johnson",
+        19
+      ],
+      [
+        9,
+        "Earnie Stewart",
+        17
+      ],
+      [
+        10,
+        "DaMarcus Beasley",
+        17
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/953.tsv",
+    "source_title": "1971 Monaco Grand Prix",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=599222217",
+    "page_id": 1122490,
+    "split": "test",
+    "group": "racing",
+    "entity_column": "Driver",
+    "value_column": "Laps",
+    "records": [
+      [
+        1,
+        "Jackie Stewart",
+        80
+      ],
+      [
+        3,
+        "Jacky Ickx",
+        80
+      ],
+      [
+        4,
+        "Denny Hulme",
+        80
+      ],
+      [
+        5,
+        "Emerson Fittipaldi",
+        79
+      ],
+      [
+        6,
+        "Rolf Stommelen",
+        79
+      ],
+      [
+        7,
+        "John Surtees",
+        79
+      ],
+      [
+        8,
+        "Henri Pescarolo",
+        77
+      ],
+      [
+        9,
+        "Pedro Rodríguez",
+        76
+      ],
+      [
+        10,
+        "Tim Schenken",
+        76
+      ],
+      [
+        11,
+        "Jo Siffert",
+        58
+      ],
+      [
+        12,
+        "Jean-Pierre Beltoise",
+        47
+      ],
+      [
+        14,
+        "Clay Regazzoni",
+        24
+      ],
+      [
+        15,
+        "Peter Gethin",
+        22
+      ],
+      [
+        16,
+        "Reine Wisell",
+        21
+      ],
+      [
+        17,
+        "François Cevert",
+        5
+      ],
+      [
+        18,
+        "Graham Hill",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/585.tsv",
+    "source_title": "1956 Winter Olympics",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=599831265",
+    "page_id": 211869,
+    "split": "test",
+    "group": "medals",
+    "entity_column": "Nation",
+    "value_column": "Gold",
+    "records": [
+      [
+        2,
+        "Austria",
+        4
+      ],
+      [
+        3,
+        "Finland",
+        3
+      ],
+      [
+        4,
+        "Switzerland",
+        3
+      ],
+      [
+        5,
+        "Sweden",
+        2
+      ],
+      [
+        6,
+        "United States",
+        2
+      ],
+      [
+        7,
+        "Norway",
+        2
+      ],
+      [
+        8,
+        "Italy",
+        1
+      ],
+      [
+        9,
+        "Germany",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/440.tsv",
+    "source_title": "Super League XVIV",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=598620331",
+    "page_id": 41578681,
+    "split": "test",
+    "group": "capacity",
+    "entity_column": "Team",
+    "value_column": "Capacity",
+    "records": [
+      [
+        1,
+        "Bradford Bulls (2014 season)",
+        27000
+      ],
+      [
+        2,
+        "Castleford Tigers (2014 season)",
+        11750
+      ],
+      [
+        3,
+        "Catalans Dragons (2014 season)",
+        14000
+      ],
+      [
+        4,
+        "Huddersfield Giants (2014 season)",
+        24544
+      ],
+      [
+        5,
+        "Hull (2014 season)",
+        25404
+      ],
+      [
+        6,
+        "Hull Kingston Rovers (2014 season)",
+        9471
+      ],
+      [
+        7,
+        "Leeds Rhinos (2014 season)",
+        22250
+      ],
+      [
+        8,
+        "London Broncos (2014 season)",
+        12700
+      ],
+      [
+        9,
+        "Salford City Reds (2014 season)",
+        12000
+      ],
+      [
+        10,
+        "St Helens RLFC (2014 season)",
+        18000
+      ],
+      [
+        11,
+        "Wakefield Trinity Wildcats (2014 season)",
+        11000
+      ],
+      [
+        12,
+        "Warrington Wolves (2014 season)",
+        15500
+      ],
+      [
+        13,
+        "Widnes Vikings (2014 season)",
+        13500
+      ],
+      [
+        14,
+        "Wigan Warriors (2014 season)",
+        25138
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/719.tsv",
+    "source_title": "India–Pakistan field hockey rivalry",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=600587362",
+    "page_id": 36830033,
+    "split": "test",
+    "group": "games",
+    "entity_column": "Year",
+    "value_column": "Matches",
+    "records": [
+      [
+        1,
+        "1978",
+        4
+      ],
+      [
+        2,
+        "1981",
+        4
+      ],
+      [
+        3,
+        "1986",
+        7
+      ],
+      [
+        4,
+        "1988",
+        6
+      ],
+      [
+        5,
+        "1998",
+        8
+      ],
+      [
+        6,
+        "1999",
+        9
+      ],
+      [
+        7,
+        "2004",
+        8
+      ],
+      [
+        8,
+        "2006",
+        6
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/867.tsv",
+    "source_title": "CSI (franchise)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=601239994",
+    "page_id": 10819266,
+    "split": "test",
+    "group": "other",
+    "entity_column": "Season",
+    "value_column": "Episodes",
+    "records": [
+      [
+        1,
+        "1",
+        23
+      ],
+      [
+        2,
+        "2",
+        23
+      ],
+      [
+        3,
+        "3",
+        23
+      ],
+      [
+        4,
+        "4",
+        23
+      ],
+      [
+        5,
+        "5",
+        25
+      ],
+      [
+        6,
+        "6",
+        24
+      ],
+      [
+        7,
+        "7",
+        24
+      ],
+      [
+        8,
+        "8",
+        17
+      ],
+      [
+        9,
+        "9",
+        24
+      ],
+      [
+        10,
+        "10",
+        23
+      ],
+      [
+        11,
+        "11",
+        22
+      ],
+      [
+        12,
+        "12",
+        22
+      ],
+      [
+        13,
+        "13",
+        22
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/520.tsv",
+    "source_title": "California gubernatorial election, 1962",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=583531845",
+    "page_id": 5897551,
+    "split": "test",
+    "group": "votes",
+    "entity_column": "County",
+    "value_column": "Votes",
+    "records": [
+      [
+        2,
+        "Trinity",
+        2201
+      ],
+      [
+        8,
+        "Yolo",
+        13334
+      ],
+      [
+        10,
+        "Placer",
+        13592
+      ],
+      [
+        12,
+        "Kings",
+        9141
+      ],
+      [
+        13,
+        "Amador",
+        2811
+      ],
+      [
+        15,
+        "Sierra",
+        676
+      ],
+      [
+        22,
+        "Napa",
+        14748
+      ],
+      [
+        26,
+        "Humboldt",
+        17739
+      ],
+      [
+        31,
+        "Los Angeles",
+        1191724
+      ],
+      [
+        33,
+        "San Bernardino",
+        88437
+      ],
+      [
+        35,
+        "Tehama",
+        5077
+      ],
+      [
+        44,
+        "Mariposa",
+        1272
+      ],
+      [
+        51,
+        "Santa Cruz",
+        17354
+      ],
+      [
+        53,
+        "Imperial",
+        8241
+      ],
+      [
+        57,
+        "Mono",
+        488
+      ],
+      [
+        58,
+        "Alpine",
+        67
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/857.tsv",
+    "source_title": "1920–21 Newport County A.F.C. season",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=600625460",
+    "page_id": 27708213,
+    "split": "test",
+    "group": "attendance",
+    "entity_column": "Date",
+    "value_column": "Attendance",
+    "records": [
+      [
+        3,
+        "4 Sep 1920",
+        10000
+      ],
+      [
+        6,
+        "18 Sep 1920",
+        8000
+      ],
+      [
+        9,
+        "9 Oct 1920",
+        14000
+      ],
+      [
+        11,
+        "21 Oct 1920",
+        10000
+      ],
+      [
+        12,
+        "23 Oct 1920",
+        9000
+      ],
+      [
+        14,
+        "6 Nov 1920",
+        7000
+      ],
+      [
+        18,
+        "11 Dec 1920",
+        7000
+      ],
+      [
+        21,
+        "27 Dec 1920",
+        10000
+      ],
+      [
+        22,
+        "1 Jan 1921",
+        7500
+      ],
+      [
+        28,
+        "19 Feb 1921",
+        7000
+      ],
+      [
+        34,
+        "26 Mar 1921",
+        10000
+      ],
+      [
+        35,
+        "28 Mar 1921",
+        6000
+      ],
+      [
+        36,
+        "2 Apr 1921",
+        7500
+      ],
+      [
+        38,
+        "16 Apr 1921",
+        14000
+      ],
+      [
+        40,
+        "30 Apr 1921",
+        5000
+      ],
+      [
+        42,
+        "7 May 1921",
+        8000
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/202-csv/66.tsv",
+    "source_title": "2005 Spanish Grand Prix",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=598740729",
+    "page_id": 1790368,
+    "split": "test",
+    "group": "points",
+    "entity_column": "Driver",
+    "value_column": "Points",
+    "records": [
+      [
+        1,
+        "Kimi Räikkönen",
+        10
+      ],
+      [
+        2,
+        "Fernando Alonso",
+        8
+      ],
+      [
+        3,
+        "Jarno Trulli",
+        6
+      ],
+      [
+        4,
+        "Ralf Schumacher",
+        5
+      ],
+      [
+        5,
+        "Giancarlo Fisichella",
+        4
+      ],
+      [
+        6,
+        "Mark Webber",
+        3
+      ],
+      [
+        7,
+        "Juan Pablo Montoya",
+        2
+      ],
+      [
+        8,
+        "David Coulthard",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/705.tsv",
+    "source_title": "2011 USL Pro season",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=600266361",
+    "page_id": 30613890,
+    "split": "test",
+    "group": "goals",
+    "entity_column": "Player",
+    "value_column": "Goals",
+    "records": [
+      [
+        1,
+        "Jhonny Arteaga",
+        13
+      ],
+      [
+        2,
+        "Matthew Delicâte",
+        10
+      ],
+      [
+        3,
+        "José Angulo",
+        9
+      ],
+      [
+        4,
+        "Maxwell Griffin",
+        9
+      ],
+      [
+        5,
+        "Luke Mulholland",
+        9
+      ],
+      [
+        6,
+        "Andriy Budnyy",
+        8
+      ],
+      [
+        7,
+        "Jamie Watson",
+        8
+      ],
+      [
+        8,
+        "Andrew Welker",
+        8
+      ],
+      [
+        9,
+        "Chris Banks",
+        7
+      ],
+      [
+        10,
+        "Sallieu Bundu",
+        7
+      ],
+      [
+        11,
+        "George Davis IV",
+        7
+      ],
+      [
+        12,
+        "Sainey Touray",
+        7
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/462.tsv",
+    "source_title": "1990 British Grand Prix",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=559906204",
+    "page_id": 1123080,
+    "split": "test",
+    "group": "racing",
+    "entity_column": "Driver",
+    "value_column": "Laps",
+    "records": [
+      [
+        1,
+        "Alain Prost",
+        64
+      ],
+      [
+        2,
+        "Thierry Boutsen",
+        64
+      ],
+      [
+        3,
+        "Ayrton Senna",
+        64
+      ],
+      [
+        4,
+        "Éric Bernard",
+        64
+      ],
+      [
+        7,
+        "Alex Caffi",
+        63
+      ],
+      [
+        9,
+        "Stefano Modena",
+        62
+      ],
+      [
+        10,
+        "Nicola Larini",
+        62
+      ],
+      [
+        12,
+        "Paolo Barilla",
+        62
+      ],
+      [
+        13,
+        "Philippe Alliot",
+        61
+      ],
+      [
+        16,
+        "Ivan Capelli",
+        48
+      ],
+      [
+        18,
+        "Derek Warwick",
+        46
+      ],
+      [
+        19,
+        "Gabriele Tarquini",
+        41
+      ],
+      [
+        21,
+        "Riccardo Patrese",
+        26
+      ],
+      [
+        22,
+        "Satoru Nakajima",
+        20
+      ],
+      [
+        23,
+        "Alessandro Nannini",
+        15
+      ],
+      [
+        25,
+        "Pierluigi Martini",
+        3
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/347.tsv",
+    "source_title": "Athletics at the 2002 Asian Games",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=589132864",
+    "page_id": 9423147,
+    "split": "test",
+    "group": "medals",
+    "entity_column": "Nation",
+    "value_column": "Gold",
+    "records": [
+      [
+        1,
+        "China (CHN)",
+        14
+      ],
+      [
+        2,
+        "India (IND)",
+        7
+      ],
+      [
+        3,
+        "Saudi Arabia (KSA)",
+        7
+      ],
+      [
+        4,
+        "Kazakhstan (KAZ)",
+        3
+      ],
+      [
+        5,
+        "South Korea (KOR)",
+        3
+      ],
+      [
+        6,
+        "Japan (JPN)",
+        2
+      ],
+      [
+        7,
+        "Bahrain (BRN)",
+        2
+      ],
+      [
+        8,
+        "Sri Lanka (SRI)",
+        2
+      ],
+      [
+        9,
+        "Qatar (QAT)",
+        1
+      ],
+      [
+        10,
+        "Thailand (THA)",
+        1
+      ],
+      [
+        11,
+        "Kyrgyzstan (KGZ)",
+        1
+      ],
+      [
+        12,
+        "Kuwait (KUW)",
+        1
+      ],
+      [
+        13,
+        "North Korea (PRK)",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/67.tsv",
+    "source_title": "List of football stadiums in France",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=600995343",
+    "page_id": 18485601,
+    "split": "test",
+    "group": "capacity",
+    "entity_column": "City",
+    "value_column": "Capacity",
+    "records": [
+      [
+        6,
+        "Lyon",
+        41044
+      ],
+      [
+        7,
+        "Nantes",
+        38285
+      ],
+      [
+        8,
+        "Saint-Étienne",
+        37587
+      ],
+      [
+        11,
+        "Bordeaux",
+        34462
+      ],
+      [
+        12,
+        "Montpellier",
+        32939
+      ],
+      [
+        13,
+        "Rennes",
+        31127
+      ],
+      [
+        14,
+        "Strasbourg",
+        29230
+      ],
+      [
+        15,
+        "Metz",
+        26700
+      ],
+      [
+        16,
+        "Le Havre",
+        25178
+      ],
+      [
+        17,
+        "Le Mans",
+        25000
+      ],
+      [
+        20,
+        "Sedan",
+        23189
+      ],
+      [
+        22,
+        "Caen",
+        21500
+      ],
+      [
+        23,
+        "Troyes",
+        20400
+      ],
+      [
+        24,
+        "Tomblaine",
+        20087
+      ],
+      [
+        25,
+        "Grenoble",
+        20068
+      ],
+      [
+        26,
+        "Montbéliard",
+        20025
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/318.tsv",
+    "source_title": "1977 Dallas Cowboys season",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=602285399",
+    "page_id": 15847691,
+    "split": "test",
+    "group": "attendance",
+    "entity_column": "Date",
+    "value_column": "Attendance",
+    "records": [
+      [
+        1,
+        "September 18",
+        47678
+      ],
+      [
+        2,
+        "September 25",
+        64215
+      ],
+      [
+        3,
+        "October 2",
+        55316
+      ],
+      [
+        4,
+        "October 9",
+        50129
+      ],
+      [
+        5,
+        "October 16",
+        62115
+      ],
+      [
+        6,
+        "October 23",
+        65507
+      ],
+      [
+        7,
+        "October 30",
+        63160
+      ],
+      [
+        8,
+        "November 6",
+        74532
+      ],
+      [
+        9,
+        "November 14",
+        64038
+      ],
+      [
+        10,
+        "November 20",
+        49761
+      ],
+      [
+        11,
+        "November 27",
+        55031
+      ],
+      [
+        12,
+        "December 4",
+        60289
+      ],
+      [
+        13,
+        "December 12",
+        55851
+      ],
+      [
+        14,
+        "December 18",
+        63752
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/417.tsv",
+    "source_title": "1971 Trans-AMA motocross series",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=545807574",
+    "page_id": 25438888,
+    "split": "test",
+    "group": "points",
+    "entity_column": "Rider",
+    "value_column": "Points",
+    "records": [
+      [
+        1,
+        "Sylvain Geboers",
+        3066
+      ],
+      [
+        2,
+        "Adolf Weil",
+        2331
+      ],
+      [
+        3,
+        "Torlief Hansen",
+        2052
+      ],
+      [
+        4,
+        "Roger De Coster",
+        1865
+      ],
+      [
+        6,
+        "Heikki Mikkola",
+        1680
+      ],
+      [
+        8,
+        "Gaston Rahier",
+        1112
+      ],
+      [
+        9,
+        "Pierre Karsmakers",
+        1110
+      ],
+      [
+        10,
+        "Dave Bickers",
+        1076
+      ],
+      [
+        11,
+        "John Banks",
+        971
+      ],
+      [
+        12,
+        "Andy Roberton",
+        810
+      ],
+      [
+        14,
+        "Mark Blackwell",
+        604
+      ],
+      [
+        15,
+        "Brad Lackey",
+        603
+      ],
+      [
+        16,
+        "Gary Jones",
+        439
+      ],
+      [
+        17,
+        "John DeSoto",
+        425
+      ],
+      [
+        19,
+        "Uno Palm",
+        324
+      ],
+      [
+        20,
+        "Peter Lamppu",
+        309
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/275.tsv",
+    "source_title": "1986 Australian Grand Prix",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=599820513",
+    "page_id": 1122976,
+    "split": "test",
+    "group": "racing",
+    "entity_column": "Driver",
+    "value_column": "Laps",
+    "records": [
+      [
+        1,
+        "Alain Prost",
+        82
+      ],
+      [
+        2,
+        "Nelson Piquet",
+        82
+      ],
+      [
+        3,
+        "Stefan Johansson",
+        81
+      ],
+      [
+        7,
+        "René Arnoux",
+        79
+      ],
+      [
+        8,
+        "Philippe Alliot",
+        79
+      ],
+      [
+        9,
+        "Jonathan Palmer",
+        77
+      ],
+      [
+        10,
+        "Teo Fabi",
+        77
+      ],
+      [
+        11,
+        "Patrick Tambay",
+        70
+      ],
+      [
+        12,
+        "Nigel Mansell",
+        63
+      ],
+      [
+        15,
+        "Allen Berg",
+        61
+      ],
+      [
+        16,
+        "Derek Warwick",
+        57
+      ],
+      [
+        17,
+        "Christian Danner",
+        52
+      ],
+      [
+        18,
+        "Thierry Boutsen",
+        50
+      ],
+      [
+        19,
+        "Ayrton Senna",
+        43
+      ],
+      [
+        20,
+        "Andrea de Cesaris",
+        40
+      ],
+      [
+        21,
+        "Gerhard Berger",
+        40
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/811.tsv",
+    "source_title": "2005 East Asian Games",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=598194499",
+    "page_id": 17841851,
+    "split": "test",
+    "group": "medals",
+    "entity_column": "Nation",
+    "value_column": "Gold",
+    "records": [
+      [
+        1,
+        "China (CHN)",
+        127
+      ],
+      [
+        2,
+        "Japan (JPN)",
+        46
+      ],
+      [
+        3,
+        "South Korea (KOR)",
+        32
+      ],
+      [
+        4,
+        "Chinese Taipei (TPE)",
+        12
+      ],
+      [
+        5,
+        "Macau (MAC)",
+        11
+      ],
+      [
+        6,
+        "North Korea (PRK)",
+        6
+      ],
+      [
+        7,
+        "Hong Kong (HKG)",
+        2
+      ],
+      [
+        8,
+        "Mongolia (MGL)",
+        1
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/204-csv/391.tsv",
+    "source_title": "2008–09 Iran Pro League",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=589569565",
+    "page_id": 17702976,
+    "split": "test",
+    "group": "capacity",
+    "entity_column": "Team",
+    "value_column": "Capacity",
+    "records": [
+      [
+        1,
+        "Aboomoslem",
+        35000
+      ],
+      [
+        2,
+        "Bargh Shiraz",
+        20000
+      ],
+      [
+        3,
+        "Damash Gilan",
+        15000
+      ],
+      [
+        4,
+        "Est. Ahvaz",
+        30000
+      ],
+      [
+        5,
+        "Esteghlal",
+        90000
+      ],
+      [
+        6,
+        "Foolad",
+        15000
+      ],
+      [
+        7,
+        "Malavan",
+        8000
+      ],
+      [
+        8,
+        "Mes Kerman",
+        15000
+      ],
+      [
+        9,
+        "Moghavemat",
+        20000
+      ],
+      [
+        11,
+        "Paykan",
+        5000
+      ],
+      [
+        12,
+        "Payam",
+        35000
+      ],
+      [
+        13,
+        "Persepolis",
+        90000
+      ],
+      [
+        15,
+        "Saba Qom",
+        15000
+      ],
+      [
+        16,
+        "Saipa",
+        15000
+      ],
+      [
+        17,
+        "Sepahan",
+        25000
+      ],
+      [
+        18,
+        "Zob Ahan",
+        25000
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/708.tsv",
+    "source_title": "1981 Iowa Hawkeyes football team",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=594355087",
+    "page_id": 20878308,
+    "split": "test",
+    "group": "attendance",
+    "entity_column": "Date",
+    "value_column": "Attendance",
+    "records": [
+      [
+        1,
+        "September 12",
+        60160
+      ],
+      [
+        2,
+        "September 19",
+        53922
+      ],
+      [
+        3,
+        "September 26",
+        60004
+      ],
+      [
+        4,
+        "October 3",
+        30113
+      ],
+      [
+        5,
+        "October 10",
+        60000
+      ],
+      [
+        6,
+        "October 17",
+        105915
+      ],
+      [
+        7,
+        "October 24",
+        60000
+      ],
+      [
+        8,
+        "October 31",
+        66877
+      ],
+      [
+        9,
+        "November 7",
+        60114
+      ],
+      [
+        10,
+        "November 14",
+        78731
+      ],
+      [
+        11,
+        "November 21",
+        60103
+      ],
+      [
+        12,
+        "January 1",
+        105611
+      ]
+    ]
+  },
+  {
+    "source_table": "csv/203-csv/578.tsv",
+    "source_title": "Ballon d'Or 1965",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=589723321",
+    "page_id": 8875482,
+    "split": "test",
+    "group": "points",
+    "entity_column": "Name",
+    "value_column": "Points",
+    "records": [
+      [
+        1,
+        "Eusébio",
+        67
+      ],
+      [
+        2,
+        "Giacinto Facchetti",
+        59
+      ],
+      [
+        3,
+        "Luis Suárez",
+        45
+      ],
+      [
+        5,
+        "Bobby Charlton",
+        19
+      ],
+      [
+        6,
+        "Flórián Albert",
+        14
+      ],
+      [
+        9,
+        "Alessandro Mazzola",
+        9
+      ],
+      [
+        10,
+        "Valery Voronin",
+        9
+      ],
+      [
+        11,
+        "Denis Law",
+        8
+      ],
+      [
+        12,
+        "Karl-Heinz Schnellinger",
+        6
+      ],
+      [
+        14,
+        "Jim Baxter",
+        5
+      ],
+      [
+        19,
+        "Franz Beckenbauer",
+        2
+      ],
+      [
+        21,
+        "Philippe Gondet",
+        2
+      ],
+      [
+        22,
+        "Andrej Kvašňák",
+        2
+      ],
+      [
+        24,
+        "Slava Metreveli",
+        2
+      ],
+      [
+        25,
+        "Ivor Allchurch",
+        1
+      ],
+      [
+        26,
+        "Jakob Kühn",
+        1
+      ]
+    ]
+  }
+]
