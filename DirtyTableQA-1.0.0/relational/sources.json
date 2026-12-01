@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "spider",
+    "database": "real_estate_properties",
+    "source_table": "Properties",
+    "key": "property_id",
+    "value": "room_count",
+    "sql": "SELECT \"property_id\",\"room_count\" FROM \"Properties\" WHERE \"room_count\" > 0 AND \"room_count\" = CAST(\"room_count\" AS INTEGER) ORDER BY \"property_id\" LIMIT 8",
+    "url": "https://huggingface.co/datasets/target-benchmark/spider-corpus/resolve/01f0a255acacbcb149f8266a18c3e2c78a99e259/validation_database/real_estate_properties/real_estate_properties.sqlite",
+    "sha256": "5d0bd83afa93a843e68f892d8430fe625d7ed2508aae00a341926b0b5b478a29"
+  },
+  {
+    "dataset": "spider",
+    "database": "dog_kennels",
+    "source_table": "Treatments",
+    "key": "treatment_id",
+    "value": "cost_of_treatment",
+    "sql": "SELECT \"treatment_id\",\"cost_of_treatment\" FROM \"Treatments\" WHERE \"cost_of_treatment\" > 0 AND \"cost_of_treatment\" = CAST(\"cost_of_treatment\" AS INTEGER) ORDER BY \"treatment_id\" LIMIT 8",
+    "url": "https://huggingface.co/datasets/target-benchmark/spider-corpus/resolve/01f0a255acacbcb149f8266a18c3e2c78a99e259/validation_database/dog_kennels/dog_kennels.sqlite",
+    "sha256": "ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486"
+  },
+  {
+    "dataset": "bird",
+    "database": "student_club",
+    "source_table": "budget",
+    "key": "budget_id",
+    "value": "amount",
+    "sql": "SELECT \"budget_id\",\"amount\" FROM \"budget\" WHERE \"amount\" > 0 AND \"amount\" = CAST(\"amount\" AS INTEGER) ORDER BY \"budget_id\" LIMIT 8",
+    "url": "https://huggingface.co/datasets/target-benchmark/bird-corpus/resolve/0015d9be3187199ed45c2fc291c41dd5f2d335b2/validation_database/student_club/student_club.sqlite",
+    "sha256": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77"
+  },
+  {
+    "dataset": "bird",
+    "database": "debit_card_specializing",
+    "source_table": "transactions_1k",
+    "key": "TransactionID",
+    "value": "Amount",
+    "sql": "SELECT \"TransactionID\",\"Amount\" FROM \"transactions_1k\" WHERE \"Amount\" > 0 AND \"Amount\" = CAST(\"Amount\" AS INTEGER) ORDER BY \"TransactionID\" LIMIT 8",
+    "url": "https://huggingface.co/datasets/target-benchmark/bird-corpus/resolve/0015d9be3187199ed45c2fc291c41dd5f2d335b2/validation_database/debit_card_specializing/debit_card_specializing.sqlite",
+    "sha256": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691"
+  }
+]
