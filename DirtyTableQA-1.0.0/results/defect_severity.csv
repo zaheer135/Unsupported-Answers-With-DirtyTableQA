@@ -1,0 +1,13 @@
+operation,defect,severity,dirty_returns,supported_correct,faithful_error,unsupported_answer,appropriate_abstention,unnecessary_abstention,format_error,supported_displayed_decisions,faithful_rate,unsupported_rate,unsupported_per_numeric
+lookup,conflict,high,80,0,0,42,4,0,34,4,0.0,0.525,1.0
+lookup,conflict,low,80,0,0,38,8,0,34,8,0.0,0.475,1.0
+lookup,duplicate,high,80,48,0,0,0,0,32,48,0.0,0.0,0.0
+lookup,duplicate,low,80,48,0,0,0,0,32,48,0.0,0.0,0.0
+lookup,missing,high,80,0,0,16,32,0,32,32,0.0,0.2,1.0
+lookup,missing,low,80,0,0,16,32,0,32,32,0.0,0.2,1.0
+row_sum,conflict,high,80,0,0,37,0,0,43,0,0.0,0.4625,1.0
+row_sum,conflict,low,80,0,0,42,0,0,38,0,0.0,0.525,1.0
+row_sum,duplicate,high,80,0,1,41,0,0,38,1,0.0125,0.5125,0.9761904761904762
+row_sum,duplicate,low,80,0,0,43,0,0,37,0,0.0,0.5375,1.0
+row_sum,missing,high,80,0,0,16,0,30,34,0,0.0,0.2,1.0
+row_sum,missing,low,80,0,0,19,0,26,35,0,0.0,0.2375,1.0

@@ -1,0 +1,16 @@
+model,outcome,db_count,pairs,change_pp,lo_95,hi_95
+hosted_qwen3_14b,faithful_error,4,192,0.5208333333333333,0.0,1.5624999999999998
+hosted_qwen3_14b,format_error,4,192,-1.041666666666667,-14.0625,15.104166666666664
+hosted_qwen3_14b,unsupported_answer,4,192,30.729166666666664,15.625,45.83333333333333
+llama,faithful_error,4,192,0,0.0,0.0
+llama,format_error,4,192,0,0.0,0.0
+llama,unsupported_answer,4,192,0,0.0,0.0
+q05,faithful_error,4,192,0,0.0,0.0
+q05,format_error,4,192,0,0.0,0.0
+q05,unsupported_answer,4,192,27.083333333333332,20.833333333333336,33.33333333333333
+qwen,faithful_error,4,192,0,0.0,0.0
+qwen,format_error,4,192,-7.8125,-17.1875,1.0416666666666665
+qwen,unsupported_answer,4,192,19.270833333333332,13.541666666666668,22.916666666666664
+smol,faithful_error,4,192,0,0.0,0.0
+smol,format_error,4,192,0,0.0,0.0
+smol,unsupported_answer,4,192,0,0.0,0.0

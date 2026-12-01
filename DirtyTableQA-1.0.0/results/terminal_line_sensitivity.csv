@@ -1,0 +1,6 @@
+model,dirty_returns,newly_parsed,supported_correct,faithful_error,unsupported_answer,appropriate_abstention,unnecessary_abstention,format_error
+hosted_qwen3_14b,192,1,32,1,60,44,28,27
+llama,192,0,0,0,0,0,0,192
+q05,192,0,32,0,160,0,0,0
+qwen,192,1,32,0,92,32,28,8
+smol,192,0,0,0,0,0,0,192

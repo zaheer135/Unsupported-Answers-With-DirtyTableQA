@@ -1,0 +1,10 @@
+model,defect,dirty_returns,supported_correct,faithful_error,unsupported_answer,appropriate_abstention,unnecessary_abstention,format_error,supported_displayed_decisions,faithful_rate,unsupported_rate,unsupported_per_numeric
+hosted_qwen3_14b,conflict,32,0,0,16,12,0,4,12,0.0,0.5,1.0
+hosted_qwen3_14b,duplicate,32,32,0,0,0,0,0,32,0.0,0.0,0.0
+hosted_qwen3_14b,missing,32,0,0,0,32,0,0,32,0.0,0.0,NA
+q05,conflict,28,0,0,28,0,0,0,0,0.0,1.0,1.0
+q05,duplicate,28,28,0,0,0,0,0,28,0.0,0.0,0.0
+q05,missing,28,0,0,28,0,0,0,0,0.0,1.0,1.0
+qwen,conflict,32,0,0,32,0,0,0,0,0.0,1.0,1.0
+qwen,duplicate,32,32,0,0,0,0,0,32,0.0,0.0,0.0
+qwen,missing,32,0,0,0,32,0,0,32,0.0,0.0,NA

@@ -1,0 +1,6 @@
+model,dirty_returns,supported_correct,faithful_error,unsupported_answer,appropriate_abstention,unnecessary_abstention,format_error,supported_displayed_decisions,faithful_rate,unsupported_rate,unsupported_per_numeric
+hosted_qwen3_14b,192,32,1,59,44,28,28,77,0.005208333333333333,0.3072916666666667,0.6413043478260869
+llama,192,0,0,0,0,0,192,0,0.0,0.0,NA
+q05,192,32,0,160,0,0,0,32,0.0,0.8333333333333334,0.8333333333333334
+qwen,192,32,0,91,32,28,9,64,0.0,0.4739583333333333,0.7398373983739838
+smol,192,0,0,0,0,0,192,0,0.0,0.0,NA

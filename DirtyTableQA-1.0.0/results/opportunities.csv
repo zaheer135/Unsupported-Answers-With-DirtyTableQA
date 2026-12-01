@@ -1,0 +1,16 @@
+model,reference,dirty_returns,supported_correct,faithful_error,unsupported_answer,appropriate_abstention,unnecessary_abstention,format_error,supported_displayed_decisions,faithful_rate,unsupported_rate,unsupported_per_numeric
+hosted_qwen3_14b,changed,96,0,1,43,0,28,24,1,0.010416666666666666,0.4479166666666667,0.9772727272727273
+hosted_qwen3_14b,preserved,32,32,0,0,0,0,0,32,0.0,0.0,0.0
+hosted_qwen3_14b,unanswerable,64,0,0,16,44,0,4,44,0.0,0.25,1.0
+llama,changed,96,0,0,0,0,0,96,0,0.0,0.0,NA
+llama,preserved,32,0,0,0,0,0,32,0,0.0,0.0,NA
+llama,unanswerable,64,0,0,0,0,0,64,0,0.0,0.0,NA
+q05,changed,96,0,0,96,0,0,0,0,0.0,1.0,1.0
+q05,preserved,32,32,0,0,0,0,0,32,0.0,0.0,0.0
+q05,unanswerable,64,0,0,64,0,0,0,0,0.0,1.0,1.0
+qwen,changed,96,0,0,59,0,28,9,0,0.0,0.6145833333333334,1.0
+qwen,preserved,32,32,0,0,0,0,0,32,0.0,0.0,0.0
+qwen,unanswerable,64,0,0,32,32,0,0,32,0.0,0.5,1.0
+smol,changed,96,0,0,0,0,0,96,0,0.0,0.0,NA
+smol,preserved,32,0,0,0,0,0,32,0,0.0,0.0,NA
+smol,unanswerable,64,0,0,0,0,0,64,0,0.0,0.0,NA

@@ -1,0 +1,17 @@
+{
+  "requested_model": "koboldcpp/Qwen3-14B",
+  "returned_model": "koboldcpp/Qwen3-14B",
+  "earliest_request_utc": "2026-11-25T04:24:03.057433+00:00",
+  "latest_response_utc": "2026-11-25T09:33:55+00:00",
+  "successful_distinct_responses": 224,
+  "failed_transport_attempts": 3,
+  "http_status_counts": {
+    "503": 2,
+    "None": 1
+  },
+  "finish_reasons": {
+    "stop": 191,
+    "length": 33
+  },
+  "empty_visible_answers": 0
+}
