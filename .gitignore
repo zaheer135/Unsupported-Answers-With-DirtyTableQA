@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.gguf
+*.sqlite
+reproduced_results/
+source_databases/
+hosted_run/
+new_results/
+DirtyTableQA-1.0.0/relational/raw/
+DirtyTableQA-1.0.0/relational/cases.jsonl

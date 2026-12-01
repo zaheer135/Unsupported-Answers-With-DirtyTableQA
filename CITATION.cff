@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this version if you use the DirtyTableQA benchmark, code or data-quality labels."
+title: "DirtyTableQA"
+version: "1.0.0"
+date-released: 2026-11-25
+authors:
+  - given-names: "Harini"
+    family-names: "Kallail"
+  - given-names: "Sai Deepak"
+    family-names: "Khetal"
+  - given-names: "Sai"
+    family-names: "Kalyan"
+repository-code: "https://github.com/zaheer135/Unsupported-Answers-With-DirtyTableQA"
+type: software
