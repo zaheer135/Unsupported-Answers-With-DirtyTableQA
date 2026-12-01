@@ -1,0 +1,3 @@
+model,distinct_prompts,scored_case_records,prompt_tokens,completion_tokens
+qwen,94,114,17448,1426
+smol,94,114,19093,3258

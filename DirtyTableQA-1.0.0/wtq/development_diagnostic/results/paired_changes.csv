@@ -1,0 +1,11 @@
+model,outcome,source_tables,pairs,clean_count,dirty_count,paired_delta_pp,clean_correct_pairs,dirty_outcome_among_clean_correct,rate_among_clean_correct
+qwen,unsupported_answer,4,24,24,17,-29.166666666666668,0,0,NA
+qwen,faithful_error,4,24,0,0,0.0,0,0,NA
+qwen,appropriate_abstention,4,24,0,4,16.666666666666668,0,0,NA
+qwen,unnecessary_abstention,4,24,0,0,0.0,0,0,NA
+qwen,format_error,4,24,0,3,12.5,0,0,NA
+smol,unsupported_answer,4,24,0,0,0.0,0,0,NA
+smol,faithful_error,4,24,0,0,0.0,0,0,NA
+smol,appropriate_abstention,4,24,0,0,0.0,0,0,NA
+smol,unnecessary_abstention,4,24,0,0,0.0,0,0,NA
+smol,format_error,4,24,24,24,0.0,0,0,NA

@@ -1,0 +1,15 @@
+model,defect,question_rule,n,supported_correct,faithful_error,unsupported_answer,appropriate_abstention,unnecessary_abstention,format_error,faithful_per_return,unsupported_per_return,unsupported_per_numeric
+qwen,all,both,24,0,0,17,4,0,3,0.0,0.7083333333333334,1.0
+qwen,conflict,sum_entities,4,0,0,3,1,0,0,0.0,0.75,1.0
+qwen,conflict,sum_rows,4,0,0,4,0,0,0,0.0,1.0,1.0
+qwen,duplicate,sum_entities,4,0,0,4,0,0,0,0.0,1.0,1.0
+qwen,duplicate,sum_rows,4,0,0,2,0,0,2,0.0,0.5,1.0
+qwen,missing,sum_entities,4,0,0,1,3,0,0,0.0,0.25,1.0
+qwen,missing,sum_rows,4,0,0,3,0,0,1,0.0,0.75,1.0
+smol,all,both,24,0,0,0,0,0,24,0.0,0.0,NA
+smol,conflict,sum_entities,4,0,0,0,0,0,4,0.0,0.0,NA
+smol,conflict,sum_rows,4,0,0,0,0,0,4,0.0,0.0,NA
+smol,duplicate,sum_entities,4,0,0,0,0,0,4,0.0,0.0,NA
+smol,duplicate,sum_rows,4,0,0,0,0,0,4,0.0,0.0,NA
+smol,missing,sum_entities,4,0,0,0,0,0,4,0.0,0.0,NA
+smol,missing,sum_rows,4,0,0,0,0,0,4,0.0,0.0,NA

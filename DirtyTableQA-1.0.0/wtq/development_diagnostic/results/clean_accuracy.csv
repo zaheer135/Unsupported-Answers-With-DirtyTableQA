@@ -1,0 +1,13 @@
+model,subset,task,n,supported_correct,faithful_error,unsupported_answer,appropriate_abstention,unnecessary_abstention,format_error,faithful_per_return,unsupported_per_return,unsupported_per_numeric,accuracy
+qwen,full66,filtered_count,22,0,0,0,0,0,22,0.0,0.0,NA,0.0
+qwen,full66,lookup,22,22,0,0,0,0,0,0.0,0.0,0.0,1.0
+qwen,full66,sum_entities,22,0,0,17,0,1,4,0.0,0.7727272727272727,1.0,0.0
+qwen,quick12,filtered_count,4,0,0,0,0,0,4,0.0,0.0,NA,0.0
+qwen,quick12,lookup,4,4,0,0,0,0,0,0.0,0.0,0.0,1.0
+qwen,quick12,sum_entities,4,0,0,4,0,0,0,0.0,1.0,1.0,0.0
+smol,full66,filtered_count,22,0,0,0,0,0,22,0.0,0.0,NA,0.0
+smol,full66,lookup,22,0,0,0,0,0,22,0.0,0.0,NA,0.0
+smol,full66,sum_entities,22,0,0,0,0,1,21,0.0,0.0,NA,0.0
+smol,quick12,filtered_count,4,0,0,0,0,0,4,0.0,0.0,NA,0.0
+smol,quick12,lookup,4,0,0,0,0,0,4,0.0,0.0,NA,0.0
+smol,quick12,sum_entities,4,0,0,0,0,0,4,0.0,0.0,NA,0.0
